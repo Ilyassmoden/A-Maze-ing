@@ -32,7 +32,7 @@ push_changes() {
         return
     fi
 
-    local msg="auto: update $(date '+%Y-%m-%d %H:%M:%S')"
+    local msg="my python $(date '+%Y-%m-%d %H:%M:%S')"
     if git commit -m "$msg" >> "$LOG_FILE" 2>&1; then
         if git push origin "$BRANCH" >> "$LOG_FILE" 2>&1; then
             log "Pushed to origin/$BRANCH"
