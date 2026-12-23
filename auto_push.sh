@@ -3,7 +3,7 @@ set -u
 
 REPO_DIR="/home/iait-elm/Documents/pytone/A-MAZE-ing"
 BRANCH="main"
-INTERVAL=5
+INTERVAL=3600
 LOG_FILE="$HOME/.local/share/git-autopush.log"
 
 mkdir -p "$(dirname "$LOG_FILE")"
