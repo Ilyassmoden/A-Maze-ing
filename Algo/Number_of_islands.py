@@ -7,6 +7,7 @@ class Solution:
         if row_n < 0 or row_n >= len(grid):
             return 0
 
+
         if col_n < 0 or col_n >= len(grid[row_n]):
             return 0
         
