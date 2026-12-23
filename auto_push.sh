@@ -3,7 +3,7 @@ set -u
 
 REPO_DIR="/home/iait-elm/Documents/pytone/A-MAZE-ing"
 BRANCH="main"
-INTERVAL=3600
+INTERVAL=3
 LOG_FILE="$HOME/.local/share/git-autopush.log"
 
 mkdir -p "$(dirname "$LOG_FILE")"
@@ -32,7 +32,7 @@ push_changes() {
         return
     fi
 
-    local msg="my python $(date '+%Y-%m-%d %H:%M:%S')"
+    local msg="final resault $(date '+%Y-%m-%d %H:%M:%S')"
     if git commit -m "$msg" >> "$LOG_FILE" 2>&1; then
         if git push origin "$BRANCH" >> "$LOG_FILE" 2>&1; then
             log "Pushed to origin/$BRANCH"

@@ -1,7 +1,5 @@
 from typing import List
 
-
-
 class Solution:
     def is_1(self,grid : list[list[str]],row_n:int ,col_n:int) -> int:
         if row_n < 0 or row_n >= len(grid):
