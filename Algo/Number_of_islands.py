@@ -10,18 +10,6 @@ class Solution:
         if col_n < 0 or col_n >= len(grid[row_n]):
             return 0
         
-
-
-
-
-
-
-
-
-
-
-
-
         if(row_n < len(grid) - 1):
             self.is_1(grid,row_n + 1,col_n)
         if(row_n > 1):
