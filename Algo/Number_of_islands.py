@@ -17,6 +17,7 @@ class Solution:
         if(col_n < len(grid[row_n]) - 1):
             self.is_1(grid,row_n,col_n + 1)
         if(col_n > 1):
+  
             self.is_1(grid,row_n,col_n - 1)
         
     def numIslands(self, grid: List[List[str]]) -> int:
