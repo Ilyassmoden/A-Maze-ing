@@ -1,4 +1,6 @@
+
 class Solution:
+
     def validPath(self, n: int, 
         edges: list[list[int]], source: int, destination: int) -> bool:
         graph = {}
@@ -9,7 +11,8 @@ class Solution:
         for u, v in edges:
             graph[u].append(v)
             graph[v].append(u)
-    
+        
+        return True
 
 n = 4
 
@@ -20,3 +23,5 @@ edges = [
 ]
 source = 0
 destination = 3
+past = Solution()
+past.validPath(n,edges,source,destination)
