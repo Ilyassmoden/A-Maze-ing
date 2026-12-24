@@ -16,6 +16,7 @@ class Solution:
 
 n = 4
 
+
 edges = [
     [0, 1],
     [0, 2],
