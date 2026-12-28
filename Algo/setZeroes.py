@@ -12,7 +12,7 @@ class Solution:
                     col_s.add(cell_n)
                     row_s.add(row_n)
                     
-        
+
         for row_n in range(M):
             for cell_n in range(N):
                 if row_n in row_s or cell_n in col_s:
